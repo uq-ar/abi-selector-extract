@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "abi-selector-extract"
 version = "0.1.0"
 description = "Extract function selectors and event topics from EVM ABI JSON."
+readme = "README.md"
 requires-python = ">=3.11"
 authors = [{ name = "uq-ar" }]
 license = { text = "MIT" }
